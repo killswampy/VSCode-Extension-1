@@ -1,0 +1,38 @@
+body {
+  background-color: #f6f8fa;
+}
+
+h1 {
+  color: #007bff;
+  border-bottom: 2px solid #0077ff;
+}
+
+pre {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+pre:hover {
+  transform: scale(1.02);
+}
+
+blockquote {
+  border-left: 4px solid #0077ff;
+  padding-left: 10px;
+  color: #57606a;
+}
+
+.alert {
+  padding: 12px;
+  background: #fff3cd;
+  border-left: 4px solid #ffbf00;
+}
+
+.spoiler {
+  margin: 10px 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
